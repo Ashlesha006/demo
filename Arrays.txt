@@ -1,0 +1,23 @@
+Date: 13/09/2024                             Arrays
+
+
+
+Collection of similar data type. Collection of values
+
+
+//Arrays 
+
+var arr = [];
+var arr = ['abc','xyz','pqr'];
+arr;
+(3) ['abc', 'xyz', 'pqr']        (3)   <- it is a count
+
+arr.length;                           <- for check the length 
+3
+
+
+
+<template>
+    <lightning-layout horizontal-align="center">
+    <lightning-layout-item size="4">
+    <lightning-input placrholder="type here" onchange={handelTypeValue}></lightnin
